@@ -1,5 +1,5 @@
 {
-  "name": "trawl-temp",
+  "name": "trawl",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,9 +9,16 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ai-sdk/openai": "^1.0.0",
+    "@tiny-fish/sdk": "^0.0.5",
+    "ai": "^4.0.0",
+    "gsap": "^3.12.0",
+    "lucide-react": "^0.408.0",
     "next": "16.2.1",
+    "openai": "^4.0.0",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "zod": "^3.0.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

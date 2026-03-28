@@ -1,5 +1,46 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Environment Configuration
+
+### Setup OpenAI API Key
+
+1. Copy the example environment file:
+   ```bash
+   cp .env.local.example .env.local
+   ```
+
+2. Get your OpenAI API key:
+   - Visit [OpenAI Platform](https://platform.openai.com/api-keys)
+   - Create a new API key
+   - Copy the key to `.env.local`:
+     ```
+     OPENAI_API_KEY=sk-proj-your-key-here
+     ```
+
+### Mock Mode (Development)
+
+If you don't have an API key or want to develop without API calls:
+
+1. Create `.env.local` from the example
+2. Add or uncomment:
+   ```
+   MOCK_MODE=true
+   ```
+
+The app will work with placeholder responses when mock mode is enabled.
+
+### Optional Configuration
+
+Edit `.env.local` to customize:
+- `OPENAI_MODEL`: Change the model (default: `gpt-4o`)
+- `MOCK_MODE`: Set to `true` to use mock responses
+
+### Security
+
+- **Never commit `.env.local`** — it's automatically ignored by `.gitignore`
+- Always use `.env.local.example` for sharing configuration templates
+- Keep API keys secure and rotate them regularly
+
 ## Getting Started
 
 First, run the development server:
